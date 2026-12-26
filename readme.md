@@ -12,11 +12,15 @@
 
 <h2 align="center">👨‍💻 About Me</h2>
 
+<img align="right" width="280" src="./assets/about-coding.jpg" alt="while(!FAANG) solve(); code(); repeat();" />
+
 - 🎓 **Computer Science Undergraduate** at **IET DAVV, Indore** (B.Tech CSE, `2025–2029` · **8.94 CGPA**)
 - ⚡ **Competitive Programmer** with **1,359+ DSA problems solved** across LeetCode, CodeChef, and Codeforces
 - 🛠️ **Full Stack / MERN-ecosystem Developer** building clean React & TypeScript interfaces backed by Node.js, Express, Prisma, and PostgreSQL
 - 🤖 **AI Enthusiast** crafting AI-powered full-stack web products that turn complex data into actionable insights
 - 🎯 **Goal:** Software Engineer at **FAANG**, solving high-scale engineering and algorithmic challenges
+
+<br clear="right" />
 
 ---
 
