@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="28" viewBox="0 0 214 28" role="img" aria-label="portfolio-somil21.vercel.app">
+  <rect x="0.5" y="0.5" width="213" height="27" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <g transform="translate(9, 6.5) scale(0.625)">
+    <g fill="none" stroke="#ffb257" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g>
+  </g>
+  <text x="30" y="18" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">portfolio-somil21.vercel.app</text>
+</svg>
