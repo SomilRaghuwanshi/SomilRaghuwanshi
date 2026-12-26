@@ -149,10 +149,6 @@
 ---
 
 <p align="center">
-  <img src="./assets/stats/profile-views.svg" alt="Profile Views" />
-</p>
-
-<p align="center">
   <i>"I build full-stack products and solve hard problems, one contest at a time."</i>
 </p>
 
