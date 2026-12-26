@@ -15,7 +15,7 @@
 <img align="right" width="280" src="./assets/about-coding.jpg" alt="while(!FAANG) solve(); code(); repeat();" />
 
 - 🎓 **Computer Science Undergraduate** at **IET DAVV, Indore** (B.Tech CSE, `2025–2029` · **8.94 CGPA**)
-- ⚡ **Competitive Programmer** with **1,359+ DSA problems solved** across LeetCode, CodeChef, and Codeforces
+- ⚡ **Competitive Programmer** with **1,195+ DSA problems solved** across LeetCode, CodeChef, and Codeforces
 - 🛠️ **Full Stack / MERN-ecosystem Developer** building clean React & TypeScript interfaces backed by Node.js, Express, Prisma, and PostgreSQL
 - 🤖 **AI Enthusiast** crafting AI-powered full-stack web products that turn complex data into actionable insights
 - 🎯 **Goal:** Software Engineer at **FAANG**, solving high-scale engineering and algorithmic challenges
@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/Somil_Raghu7719/"><img src="./assets/badges/cp-leetcode.svg" alt="LeetCode Knight 1874" /></a>
-  <a href="https://codeforces.com/profile/SomilR"><img src="./assets/badges/cp-codeforces.svg" alt="Codeforces Pupil 1224" /></a>
+  <a href="https://codeforces.com/profile/SomilRaghuwanshi"><img src="./assets/badges/cp-codeforces.svg" alt="Codeforces SomilRaghuwanshi" /></a>
   <a href="https://www.codechef.com/users/somilraghu1"><img src="./assets/badges/cp-codechef.svg" alt="CodeChef 1506" /></a>
   <a href="https://github.com/SomilRaghuwanshi"><img src="./assets/badges/cp-github.svg" alt="GitHub" /></a>
   <a href="https://github.com/SomilRaghuwanshi/data-Structures-Algo"><img src="./assets/badges/cp-striver-a2z.svg" alt="Striver A2Z Journey" /></a>
@@ -40,8 +40,8 @@
 | :--- | :--- | :--- | :---: | :--- |
 | **LeetCode** | [`Somil_Raghu7719`](https://leetcode.com/u/Somil_Raghu7719/) | **1,874** · **Knight** (Top 5.62%) | **812** *(270E · 489M · 53H)* | 32 contests · 98-day max streak · Annual Badge 2026 |
 | **CodeChef** | [`somilraghu1`](https://www.codechef.com/users/somilraghu1) | **1,506** · 2★ (Div 3) | **337** | 16 contests · Silver Problem Solver · 93% C++ Skill Test |
-| **Codeforces** | [`SomilR`](https://codeforces.com/profile/SomilR) | **1,224** (Peak) · **Pupil** | **210** | 10 contests · Implementation, Math, Greedy, DP |
-| **GitHub / DSA** | [`data-Structures-Algo`](https://github.com/SomilRaghuwanshi/data-Structures-Algo) | **Striver A2Z & CP** | **1,359+ Total** | Structured C++ solutions across LeetCode & CP sheets |
+| **Codeforces** | [`SomilRaghuwanshi`](https://codeforces.com/profile/SomilRaghuwanshi) | **Unrated** *(New Account)* | **46** | Active practice · Starting rated contests soon |
+| **GitHub / DSA** | [`data-Structures-Algo`](https://github.com/SomilRaghuwanshi/data-Structures-Algo) | **Striver A2Z & CP** | **1,195+ Total** | Structured C++ solutions across LeetCode & CP sheets |
 
 </div>
 
@@ -49,8 +49,8 @@
   <a href="https://leetcode.com/u/Somil_Raghu7719/">
     <img src="./assets/stats/leetcode-stats.svg" alt="Somil's LeetCode Stats" width="49%" />
   </a>
-  <a href="https://codeforces.com/profile/SomilR">
-    <img src="./assets/stats/codeforces-stats.svg" alt="Somil's Codeforces Stats" width="49%" />
+  <a href="https://www.codechef.com/users/somilraghu1">
+    <img src="./assets/stats/codechef-stats.svg" alt="Somil's CodeChef Stats" width="49%" />
   </a>
 </p>
 
@@ -113,8 +113,8 @@
 <h2 align="center">🏅 Achievements</h2>
 
 - 🏆 **LeetCode Knight** (`1,874` rating · **Top 5.62%** globally) with **812** solved problems and **2026 Annual Badge** (200-Day & 100-Day streaks)
-- 💡 **1,359+ DSA & Competitive Programming problems** solved across LeetCode, CodeChef, and Codeforces (**58** rated contests)
-- ⚡ **Codeforces Pupil** (Peak `1,224`) & **CodeChef 1,506** (Silver Problem Solver · `93%` C++ Skill Test)
+- 💡 **1,195+ DSA & Competitive Programming problems** solved across LeetCode, CodeChef, and Codeforces
+- ⭐ **CodeChef 1,506 (2★)** with **337** solved problems, Silver Problem Solver, and `93%` C++ Skill Test score
 - 🥉 **Top 3 Finish** in *Rookie Rumble* competitive coding contest at IET DAVV
 - 🎯 **96 Percentile** in JEE Main 2025 · **8.94 CGPA** in B.Tech CSE (IET DAVV, Indore)
 - 📰 **District Topper (97%)** in Class X Board Exams — featured in a *Zee News* interview and **honored by the Hon'ble Education Minister of Madhya Pradesh**
@@ -125,7 +125,7 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/Somil_Raghu7719/"><img src="./assets/badges/profile-leetcode.svg" alt="LeetCode" height="34" /></a>
-  <a href="https://codeforces.com/profile/SomilR"><img src="./assets/badges/profile-codeforces.svg" alt="Codeforces" height="34" /></a>
+  <a href="https://codeforces.com/profile/SomilRaghuwanshi"><img src="./assets/badges/profile-codeforces.svg" alt="Codeforces" height="34" /></a>
   <a href="https://www.codechef.com/users/somilraghu1"><img src="./assets/badges/profile-codechef.svg" alt="CodeChef" height="34" /></a>
   <a href="https://www.linkedin.com/in/somilraghuwanshi/"><img src="./assets/badges/profile-linkedin.svg" alt="LinkedIn" height="34" /></a>
   <a href="https://somilraghu-portfolio.vercel.app"><img src="./assets/badges/profile-portfolio.svg" alt="Portfolio" height="34" /></a>
