@@ -72,7 +72,7 @@
     <g class="spin s2"><use xlink:href="#b2"/></g>
   </g>
 </g>
-    <text class="title" x="607" y="452" text-anchor="middle" font-family="'Cinzel Decorative', Georgia, serif" font-weight="400" font-size="44" letter-spacing="14" fill="#14161c">SOMIL RAGHUWANSHI</text>
+    <text class="title" x="607" y="452" text-anchor="middle" font-family="'Cinzel Decorative', Georgia, serif" font-weight="400" font-size="44" letter-spacing="14" fill="#14161c">SOMIL<tspan dx="28">RAGHUWANSHI</tspan></text>
     <text class="sub" x="602" y="486" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="16" letter-spacing="2" fill="#5a6070">Competitive Programmer | Full Stack Developer</text>
   </g>
   <g class="bar-top">
