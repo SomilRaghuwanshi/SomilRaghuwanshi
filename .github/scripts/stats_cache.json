@@ -1,0 +1,97 @@
+{
+  "leetcode": {
+    "total": 820,
+    "easy": 271,
+    "medium": 496,
+    "hard": 53,
+    "rating": 1874,
+    "top_pct": 5.62,
+    "contests": 32,
+    "tier": "Knight",
+    "max_streak": 98
+  },
+  "codechef": {
+    "rating": 1506,
+    "max_rating": 1506,
+    "stars": 2,
+    "division": "Div 3",
+    "league": "Bronze League",
+    "global_rank": 24346,
+    "country_rank": 23041,
+    "solved": 337,
+    "contests": 16,
+    "history": [
+      {
+        "date": "2025-12-24",
+        "rating": 1006
+      },
+      {
+        "date": "2026-02-18",
+        "rating": 1152
+      },
+      {
+        "date": "2026-02-25",
+        "rating": 1244
+      },
+      {
+        "date": "2026-03-11",
+        "rating": 1228
+      },
+      {
+        "date": "2026-03-18",
+        "rating": 1269
+      },
+      {
+        "date": "2026-03-25",
+        "rating": 1225
+      },
+      {
+        "date": "2026-06-03",
+        "rating": 1269
+      },
+      {
+        "date": "2026-06-10",
+        "rating": 1331
+      },
+      {
+        "date": "2026-08-26",
+        "rating": 1385
+      },
+      {
+        "date": "2026-09-30",
+        "rating": 1407
+      },
+      {
+        "date": "2026-10-07",
+        "rating": 1426
+      },
+      {
+        "date": "2026-10-14",
+        "rating": 1391
+      },
+      {
+        "date": "2026-11-25",
+        "rating": 1432
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1462
+      },
+      {
+        "date": "2026-12-16",
+        "rating": 1502
+      },
+      {
+        "date": "2026-12-23",
+        "rating": 1506
+      }
+    ]
+  },
+  "codeforces": {
+    "rating": null,
+    "max_rating": null,
+    "rank": null,
+    "solved": 65,
+    "contests": 0
+  }
+}
