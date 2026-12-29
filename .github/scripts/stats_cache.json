@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "total": 820,
-    "easy": 271,
+    "total": 821,
+    "easy": 272,
     "medium": 496,
     "hard": 53,
     "rating": 1874,
@@ -88,10 +88,10 @@
     ]
   },
   "codeforces": {
-    "rating": null,
-    "max_rating": null,
-    "rank": null,
-    "solved": 65,
-    "contests": 0
+    "rating": 446,
+    "max_rating": 446,
+    "rank": "Newbie",
+    "solved": 67,
+    "contests": 1
   }
 }
