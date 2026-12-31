@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "total": 826,
+    "total": 827,
     "easy": 273,
-    "medium": 500,
+    "medium": 501,
     "hard": 53,
     "rating": 1874,
     "top_pct": 5.62,
@@ -95,7 +95,7 @@
     "rating": 446,
     "max_rating": 446,
     "rank": "Newbie",
-    "solved": 69,
+    "solved": 71,
     "contests": 1
   }
 }
