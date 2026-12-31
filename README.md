@@ -40,7 +40,7 @@
 | Platform | Handle | Rating / Tier | Problems Solved | Contests / Highlights |
 | :--- | :--- | :--- | :---: | :--- |
 | **LeetCode** | [`Somil_Raghu7719`](https://leetcode.com/u/Somil_Raghu7719/) | **1,874** · **Knight** (Top 5.62%) | **827** *(273E · 501M · 53H)* | 32 contests · 98-day max streak · Annual Badge 2026 |
-| **CodeChef** | [`somilraghu1`](https://www.codechef.com/users/somilraghu1) | **1,506** · 2★ (Div 3) | **340** | 17 contests · Silver Problem Solver · 93% C++ Skill Test |
+| **CodeChef** | [`somilraghu1`](https://www.codechef.com/users/somilraghu1) | **1,506** · 2★ (Div 3) | **340** | 14 contests · Silver Problem Solver · 93% C++ Skill Test |
 | **Codeforces** | [`SomilRaghuwanshi`](https://codeforces.com/profile/SomilRaghuwanshi) | **446** · **Newbie** | **71** | 1 contests · Active competitive programmer |
 | **GitHub / DSA** | [`data-Structures-Algo`](https://github.com/SomilRaghuwanshi/data-Structures-Algo) | **Striver A2Z & CP** | **1,238+ Total** | Structured C++ solutions across LeetCode & CP sheets |
 <!-- /CP_TABLE_END -->

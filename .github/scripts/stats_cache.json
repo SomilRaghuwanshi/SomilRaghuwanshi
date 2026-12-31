@@ -12,14 +12,14 @@
   },
   "codechef": {
     "rating": 1506,
-    "max_rating": 1502,
+    "max_rating": 1462,
     "stars": 2,
     "division": "Div 3",
     "league": "Bronze League",
     "global_rank": 24346,
     "country_rank": 23041,
     "solved": 340,
-    "contests": 17,
+    "contests": 14,
     "history": [
       {
         "date": "2025-12-24",
@@ -76,18 +76,6 @@
       {
         "date": "2026-12-02",
         "rating": 1462
-      },
-      {
-        "date": "2026-12-16",
-        "rating": 1502
-      },
-      {
-        "date": "2026-12-23",
-        "rating": 1477
-      },
-      {
-        "date": "2026-12-30",
-        "rating": 1475
       }
     ]
   },
