@@ -32,7 +32,7 @@
     <circle cx="42" cy="42" r="40" fill="none" stroke="#363636" stroke-width="6"/>
     <circle cx="42" cy="42" r="40" fill="none" stroke="#C98A5B" stroke-width="6"
             stroke-dasharray="205 252" stroke-linecap="round" transform="rotate(-90 42 42)"/>
-    <text x="42" y="40" text-anchor="middle" class="val" font-size="24">337</text>
+    <text x="42" y="40" text-anchor="middle" class="val" font-size="24">340</text>
     <text x="42" y="57" text-anchor="middle" class="sub" font-size="11">Solved</text>
   </g>
 
@@ -59,30 +59,31 @@
   <text x="20" y="250" class="val">1506</text>
 
   <text x="160" y="220" class="label">Highest Rating</text>
-  <text x="160" y="250" class="val">1506</text>
+  <text x="160" y="250" class="val">1502</text>
 
   <text x="480" y="220" text-anchor="end" class="label">Div 3 · Bronze League</text>
-  <text x="480" y="250" text-anchor="end" class="val">16 Contests</text>
+  <text x="480" y="250" text-anchor="end" class="val">17 Contests</text>
 
   <text x="48" y="369.50" text-anchor="end" class="grid-lbl">1000</text><line x1="56" y1="366.0" x2="476" y2="366.0" stroke="#262626" stroke-width="1"/><text x="48" y="344.95" text-anchor="end" class="grid-lbl">1150</text><line x1="56" y1="341.45" x2="476" y2="341.45" stroke="#262626" stroke-width="1"/><text x="48" y="320.41" text-anchor="end" class="grid-lbl">1300</text><line x1="56" y1="316.91" x2="476" y2="316.91" stroke="#262626" stroke-width="1"/><text x="48" y="295.86" text-anchor="end" class="grid-lbl">1450</text><line x1="56" y1="292.36" x2="476" y2="292.36" stroke="#262626" stroke-width="1"/><text x="48" y="279.50" text-anchor="end" class="grid-lbl">1550</text><line x1="56" y1="276.0" x2="476" y2="276.0" stroke="#262626" stroke-width="1"/>
-  <polygon points="56.0,366.0 56.0,365.02 120.62,341.13 128.69,326.07 144.85,328.69 152.92,321.98 161.0,329.18 241.77,321.98 249.85,311.84 338.69,303.0 379.08,299.4 387.15,296.29 395.23,302.02 443.69,295.31 451.77,290.4 467.92,283.85 476.0,283.2 476.0,366.0" fill="url(#ccArea)"/>
-  <polyline points="56.0,365.02 120.62,341.13 128.69,326.07 144.85,328.69 152.92,321.98 161.0,329.18 241.77,321.98 249.85,311.84 338.69,303.0 379.08,299.4 387.15,296.29 395.23,302.02 443.69,295.31 451.77,290.4 467.92,283.85 476.0,283.2" fill="none" stroke="#C98A5B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="56.0,366.0 56.0,365.02 119.4,341.13 127.32,326.07 143.17,328.69 151.09,321.98 159.02,329.18 238.26,321.98 246.19,311.84 333.36,303.0 372.98,299.4 380.91,296.29 388.83,302.02 436.38,295.31 444.3,290.4 460.15,283.85 468.08,287.95 476.0,288.27 476.0,366.0" fill="url(#ccArea)"/>
+  <polyline points="56.0,365.02 119.4,341.13 127.32,326.07 143.17,328.69 151.09,321.98 159.02,329.18 238.26,321.98 246.19,311.84 333.36,303.0 372.98,299.4 380.91,296.29 388.83,302.02 436.38,295.31 444.3,290.4 460.15,283.85 468.08,287.95 476.0,288.27" fill="none" stroke="#C98A5B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="56.0" cy="365.02" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="120.62" cy="341.13" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="128.69" cy="326.07" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="144.85" cy="328.69" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="152.92" cy="321.98" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="161.0" cy="329.18" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="241.77" cy="321.98" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="249.85" cy="311.84" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="338.69" cy="303.0" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="379.08" cy="299.4" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="387.15" cy="296.29" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="395.23" cy="302.02" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="443.69" cy="295.31" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="451.77" cy="290.4" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="467.92" cy="283.85" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
-    <circle cx="476.0" cy="283.2" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="119.4" cy="341.13" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="127.32" cy="326.07" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="143.17" cy="328.69" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="151.09" cy="321.98" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="159.02" cy="329.18" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="238.26" cy="321.98" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="246.19" cy="311.84" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="333.36" cy="303.0" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="372.98" cy="299.4" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="380.91" cy="296.29" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="388.83" cy="302.02" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="436.38" cy="295.31" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="444.3" cy="290.4" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="460.15" cy="283.85" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="468.08" cy="287.95" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
+    <circle cx="476.0" cy="288.27" r="2.6" fill="#C98A5B" stroke="#101010" stroke-width="1"/>
 
   <text x="56" y="385" class="sub">2025/12</text>
   <text x="476" y="385" text-anchor="end" class="sub">2026/12</text>

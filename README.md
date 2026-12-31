@@ -15,7 +15,7 @@
 <img align="right" width="280" src="./assets/about-coding.jpg" alt="while(!FAANG) solve(); code(); repeat();" />
 
 - 🎓 **Computer Science Undergraduate** at **IET DAVV, Indore** (B.Tech CSE, `2025–2029` · **8.94 CGPA**)
-- ⚡ **Competitive Programmer** with <!-- CP_ABOUT_SOLVED -->**1,225+ DSA problems solved**<!-- /CP_ABOUT_SOLVED --> across LeetCode, CodeChef, and Codeforces
+- ⚡ **Competitive Programmer** with <!-- CP_ABOUT_SOLVED -->**1,235+ DSA problems solved**<!-- /CP_ABOUT_SOLVED --> across LeetCode, CodeChef, and Codeforces
 - 🛠️ **Full Stack / MERN-ecosystem Developer** building clean React & TypeScript interfaces backed by Node.js, Express, Prisma, and PostgreSQL
 - 🤖 **AI Enthusiast** crafting AI-powered full-stack web products that turn complex data into actionable insights
 - 🎯 **Goal:** Software Engineer at **FAANG**, solving high-scale engineering and algorithmic challenges
@@ -39,10 +39,10 @@
 <!-- CP_TABLE_START -->
 | Platform | Handle | Rating / Tier | Problems Solved | Contests / Highlights |
 | :--- | :--- | :--- | :---: | :--- |
-| **LeetCode** | [`Somil_Raghu7719`](https://leetcode.com/u/Somil_Raghu7719/) | **1,874** · **Knight** (Top 5.62%) | **821** *(272E · 496M · 53H)* | 32 contests · 98-day max streak · Annual Badge 2026 |
-| **CodeChef** | [`somilraghu1`](https://www.codechef.com/users/somilraghu1) | **1,506** · 2★ (Div 3) | **337** | 16 contests · Silver Problem Solver · 93% C++ Skill Test |
-| **Codeforces** | [`SomilRaghuwanshi`](https://codeforces.com/profile/SomilRaghuwanshi) | **446** · **Newbie** | **67** | 1 contests · Active competitive programmer |
-| **GitHub / DSA** | [`data-Structures-Algo`](https://github.com/SomilRaghuwanshi/data-Structures-Algo) | **Striver A2Z & CP** | **1,225+ Total** | Structured C++ solutions across LeetCode & CP sheets |
+| **LeetCode** | [`Somil_Raghu7719`](https://leetcode.com/u/Somil_Raghu7719/) | **1,874** · **Knight** (Top 5.62%) | **826** *(273E · 500M · 53H)* | 32 contests · 98-day max streak · Annual Badge 2026 |
+| **CodeChef** | [`somilraghu1`](https://www.codechef.com/users/somilraghu1) | **1,506** · 2★ (Div 3) | **340** | 17 contests · Silver Problem Solver · 93% C++ Skill Test |
+| **Codeforces** | [`SomilRaghuwanshi`](https://codeforces.com/profile/SomilRaghuwanshi) | **446** · **Newbie** | **69** | 1 contests · Active competitive programmer |
+| **GitHub / DSA** | [`data-Structures-Algo`](https://github.com/SomilRaghuwanshi/data-Structures-Algo) | **Striver A2Z & CP** | **1,235+ Total** | Structured C++ solutions across LeetCode & CP sheets |
 <!-- /CP_TABLE_END -->
 
 </div>
@@ -115,9 +115,9 @@
 <h2 align="center">🏅 Achievements</h2>
 
 <!-- CP_ACHIEVEMENTS_START -->
-- 🏆 **LeetCode Knight** (`1,874` rating · **Top 5.62%** globally) with **821** solved problems and **2026 Annual Badge** (200-Day & 100-Day streaks)
-- 💡 **1,225+ DSA & Competitive Programming problems** solved across LeetCode, CodeChef, and Codeforces
-- ⭐ **CodeChef 1,506 (2★)** with **337** solved problems, Silver Problem Solver, and `93%` C++ Skill Test score
+- 🏆 **LeetCode Knight** (`1,874` rating · **Top 5.62%** globally) with **826** solved problems and **2026 Annual Badge** (200-Day & 100-Day streaks)
+- 💡 **1,235+ DSA & Competitive Programming problems** solved across LeetCode, CodeChef, and Codeforces
+- ⭐ **CodeChef 1,506 (2★)** with **340** solved problems, Silver Problem Solver, and `93%` C++ Skill Test score
 <!-- /CP_ACHIEVEMENTS_END -->
 - 🥉 **Top 3 Finish** in *Rookie Rumble* competitive coding contest at IET DAVV
 - 🎯 **96 Percentile** in JEE Main 2025 · **8.94 CGPA** in B.Tech CSE (IET DAVV, Indore)

@@ -418,6 +418,58 @@ def refresh_github_cards() -> None:
     )
 
 
+def update_hero_telemetry() -> None:
+    try:
+        raw, _ = http_get(f"https://github.com/users/{GH_USER}/contributions")
+        html = raw.decode("utf-8", errors="ignore")
+
+        m_tot = re.search(r"([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year", html, re.I)
+        days = {}
+        for m in re.finditer(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*id="([^"]+)"', html):
+            days[m.group(2)] = (m.group(1), 0)
+        for m in re.finditer(r'for="([^"]+)"[^>]*>([^<]+)</tool-tip>', html):
+            cid, tip = m.group(1), m.group(2).strip()
+            if cid in days:
+                d_str, _ = days[cid]
+                m_cnt = re.match(r"(\d+)\s+contribution", tip)
+                days[cid] = (d_str, int(m_cnt.group(1)) if m_cnt else 0)
+
+        sorted_days = sorted(days.values(), key=lambda x: x[0])
+        if not sorted_days:
+            print("Hero telemetry warn: no contribution cells parsed")
+            return
+
+        total = int(m_tot.group(1).replace(",", "")) if m_tot else sum(c for _, c in sorted_days)
+        active_days = sum(1 for _, c in sorted_days if c > 0)
+        longest = cur = 0
+        prev_date = None
+        for d_str, c in sorted_days:
+            dt = datetime.strptime(d_str, "%Y-%m-%d").date()
+            if c > 0:
+                cur = (cur + 1) if (prev_date is not None and (dt - prev_date).days == 1) else 1
+                longest = max(longest, cur)
+            else:
+                cur = 0
+            prev_date = dt
+
+        hud_text = f"{total} CONTRIBUTIONS  ·  {active_days} DAYS IN ORBIT  ·  LONGEST BURN {longest} DAYS"
+        for fname in ("singularity-hero-dark.svg", "singularity-hero-light.svg"):
+            p = os.path.join(ROOT, "assets", fname)
+            with open(p, "r", encoding="utf-8") as f:
+                svg = f.read()
+            svg = re.sub(
+                r"\d+\s+CONTRIBUTIONS\s+·\s+\d+\s+DAYS IN ORBIT\s+·\s+LONGEST BURN\s+\d+\s+DAYS",
+                hud_text,
+                svg,
+            )
+            svg = re.sub(r"is made of \d+ contributions", f"is made of {total} contributions", svg)
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(svg)
+        print(f"OK hero telemetry: {hud_text}")
+    except Exception as e:
+        print(f"Hero telemetry warn: {e}")
+
+
 def update_readme(lc: dict, cc: dict, cf: dict) -> None:
     total = int(lc["total"]) + int(cc["solved"]) + int(cf["solved"])
     with open(README_PATH, "r", encoding="utf-8") as f:
@@ -485,6 +537,7 @@ def main() -> None:
     cc = fetch_codechef(cache["codechef"])
     cf = fetch_codeforces(cache["codeforces"])
     refresh_github_cards()
+    update_hero_telemetry()
 
     new_cache = {"leetcode": lc, "codechef": cc, "codeforces": cf}
     with open(CACHE_PATH, "w", encoding="utf-8") as f:
