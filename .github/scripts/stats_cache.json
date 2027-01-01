@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "total": 827,
-    "easy": 273,
+    "total": 828,
+    "easy": 274,
     "medium": 501,
     "hard": 53,
     "rating": 1874,
@@ -12,14 +12,14 @@
   },
   "codechef": {
     "rating": 1506,
-    "max_rating": 1462,
+    "max_rating": 1502,
     "stars": 2,
     "division": "Div 3",
     "league": "Bronze League",
     "global_rank": 24346,
     "country_rank": 23041,
     "solved": 340,
-    "contests": 14,
+    "contests": 15,
     "history": [
       {
         "date": "2025-12-24",
@@ -76,6 +76,10 @@
       {
         "date": "2026-12-02",
         "rating": 1462
+      },
+      {
+        "date": "2026-12-16",
+        "rating": 1502
       }
     ]
   },
@@ -83,7 +87,7 @@
     "rating": 446,
     "max_rating": 446,
     "rank": "Newbie",
-    "solved": 71,
+    "solved": 75,
     "contests": 1
   }
 }
